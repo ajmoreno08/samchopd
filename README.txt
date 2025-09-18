@@ -1,0 +1,2 @@
+Change STAFF_SECRET in apps_script.gs to a strong password before deploying.
+Web app URL used: https://script.google.com/macros/s/AKfycbxeBJdHY-NCs78piHp1Sfw-jNKnhLQ-3hi2vLzGucMzFTCBNe4iEYclmt4805AblJi_/exec
